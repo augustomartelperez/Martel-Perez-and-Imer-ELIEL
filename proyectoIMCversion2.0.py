@@ -1,6 +1,5 @@
 import tkinter as tk
 
-# Clase Persona
 class Persona:
     def __init__(self, peso, altura):
         self.peso = peso
